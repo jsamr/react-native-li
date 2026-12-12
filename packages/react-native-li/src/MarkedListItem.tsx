@@ -24,6 +24,15 @@ export type MarkedListItemProps = Required<
   maxNumOfCodepoints: number;
   enableMarkerClipping: boolean;
   style: StyleProp<ViewStyle>;
+  /**
+   * Used to locate this list item in tests.
+   *
+   * @remarks
+   * Unset by default. A non-empty `testID` keeps React Native from flattening
+   * the container view of the item, so every list item would become a native
+   * view of its own.
+   */
+  testID?: string;
 };
 
 /**
@@ -48,11 +57,12 @@ export default function MarkedListItem({
   style,
   renderMarker,
   enableMarkerClipping,
+  testID,
   children
 }: PropsWithChildren<MarkedListItemProps>) {
   return (
     <View
-      testID="marked-list-item"
+      testID={testID}
       style={[rtlLineReversed ? styles.lineRtl : styles.lineLtr, style]}
       key={index}>
       {renderMarker({

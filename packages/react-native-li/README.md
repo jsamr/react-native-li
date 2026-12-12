@@ -202,6 +202,14 @@ Width is approximated with the maximum marker string length in range, but letter
 
 Don't forget to add `flexShrink: 1` to your `Text` element.
 
+### How can I find list items in tests?
+
+List items have no `testID` by default, so that React Native can flatten
+their container views (versions up to 2.3.1 set `testID="marked-list-item"`
+on every item). Render the items with [`MarkedListItem`](docs/react-native-li.markedlistitem.md)
+and [`useMarkedList`](docs/react-native-li.usemarkedlist.md) and pass your own
+`testID` to `MarkedListItem`.
+
 ### How to extend a preset, such as changing the prefix or suffix?
 
 That's really stunningly easy:
