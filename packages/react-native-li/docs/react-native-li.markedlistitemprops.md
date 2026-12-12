@@ -15,6 +15,7 @@ export declare type MarkedListItemProps = Required<Pick<MarkedListProps, 'counte
     maxNumOfCodepoints: number;
     enableMarkerClipping: boolean;
     style: StyleProp<ViewStyle>;
+    testID?: string;
 };
 ```
 <b>References:</b> [MarkedListProps](./react-native-li.markedlistprops.md)

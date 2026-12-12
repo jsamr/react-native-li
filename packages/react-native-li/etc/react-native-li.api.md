@@ -22,7 +22,7 @@ export { MarkedList }
 export default MarkedList;
 
 // @public
-export function MarkedListItem({ counterRenderer, index, startIndex, rtlLineReversed, rtlMarkerReversed, markerTextStyle, markerBoxStyle, maxNumOfCodepoints, markerTextWidth, style, renderMarker, enableMarkerClipping, children }: PropsWithChildren<MarkedListItemProps>): JSX.Element;
+export function MarkedListItem({ counterRenderer, index, startIndex, rtlLineReversed, rtlMarkerReversed, markerTextStyle, markerBoxStyle, maxNumOfCodepoints, markerTextWidth, style, renderMarker, enableMarkerClipping, testID, children }: PropsWithChildren<MarkedListItemProps>): JSX.Element;
 
 // @public
 export type MarkedListItemProps = Required<Pick<MarkedListProps, 'counterRenderer' | 'renderMarker' | 'markerTextStyle' | 'markerBoxStyle' | 'rtlLineReversed' | 'rtlMarkerReversed' | 'startIndex'>> & {
@@ -31,6 +31,7 @@ export type MarkedListItemProps = Required<Pick<MarkedListProps, 'counterRendere
     maxNumOfCodepoints: number;
     enableMarkerClipping: boolean;
     style: StyleProp<ViewStyle>;
+    testID?: string;
 };
 
 // @public
